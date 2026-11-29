@@ -118,3 +118,13 @@ No clear malicious activity was established from the packets reviewed.
 This project provided practical experience in network traffic analysis using Wireshark and strengthened my understanding of common network protocols from a defensive security perspective.
 
 **Project 01 — Completed.**
+
+## Project Evidence
+
+Practical screenshots are available in the [`Screenshots/`](Screenshots/) directory.
+
+## Final Report
+
+Read the complete technical report:
+
+[Final Report — Network Traffic Analysis](Final-Report-Project-01-Network-Traffic-Analysis.pdf)
